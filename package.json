@@ -1,0 +1,26 @@
+{
+  "name": "twilio-studio-test",
+  "version": "1.0.0",
+  "description": "Test Twilio Studio Flow with custom messages and webhooks",
+  "main": "twilio_call.js",
+  "scripts": {
+    "test": "node twilio_call.js",
+    "call:basic": "node twilio_call.js",
+    "call:greeting": "node twilio_call.js custom greeting",
+    "call:support": "node twilio_call.js custom support",
+    "call:billing": "node twilio_call.js custom billing"
+  },
+  "keywords": [
+    "twilio",
+    "studio",
+    "ivr",
+    "voice"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "twilio": "^4.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {}
+}
